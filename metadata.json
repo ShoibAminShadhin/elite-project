@@ -1,0 +1,6 @@
+{
+  "name": "Elite Tech from Dazzle",
+  "description": "A modern tech e-commerce web app inspired by dazzle.com.bd, featuring tech product galleries, categories, cart management, checkout flow, order tracking, and AI tech recommendation assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
